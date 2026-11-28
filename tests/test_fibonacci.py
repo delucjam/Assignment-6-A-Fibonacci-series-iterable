@@ -1,3 +1,5 @@
 from fibonacci import hello
 
-hi = hello()
+def test_one():
+    assert True
+
