@@ -1,1 +1,3 @@
-import fibonacci
+from fibonacci import hello
+
+hi = hello()
