@@ -24,3 +24,7 @@ def test_5():
 def test_6():
     step6 = [x for x in Fibonacci(10)]
     assert step6 == [0,1,1,2,3,5,8,13,21,34,55]
+
+def test_7():
+    step7 = [x for x in Fibonacci(-5)]
+    assert step7 == []
