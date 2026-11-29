@@ -20,3 +20,7 @@ def test_4():
 def test_5():
     step5 = [x for x in Fibonacci(4)]
     assert step5 == [0,1,1,2,3]
+
+def test_6():
+    step6 = [x for x in Fibonacci(10)]
+    assert step6 == [0,1,1,2,3,5,8,13,21,34,55]
