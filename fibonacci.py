@@ -14,8 +14,7 @@ class Fibonacci:
         if type(self.stop) != int:
             raise ValueError('Variable must be an integer')
         else:
-            self.stop += 1
-            while self.n <= self.stop:
+            while self.n <= self.stop + 1:
                 self.current_value = self.fiblist[-1] + self.fiblist[-2]
                 self.fiblist.append(self.current_value)
                 self.n += 1
