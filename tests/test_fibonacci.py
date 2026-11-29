@@ -9,4 +9,6 @@ def test_2():
     step2 = [x for x in Fibonacci(0)]
     assert step2 == [0]
 
-
+def test_3():
+    step3 = [x for x in Fibonacci(1)]
+    assert step3 == [0,1]
